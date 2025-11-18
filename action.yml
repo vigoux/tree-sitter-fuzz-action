@@ -1,13 +1,15 @@
-name: "Tree-sitter fuzzing action"
+
+
+
+name: Tree-sitter: "fuzzing action"
 description: "Fuzzing of tree-sitter grammars using LibFuzzer"
-inputs:
-  language:
-    description: "Name of the language (in your grammar.js)"
+inputs language:description: Name of the language in your "Grammar.JS" 
     required: true
   external-scanner:
     description: "Path to your external scanner"
   timeout:
     description: "Time to wait if the fuzzer hangs"
+    
     default: 10
   time:
     description: "Fuzzing time"
@@ -20,3 +22,8 @@ runs:
     - ${{ inputs.timeout }}
     - ${{ inputs.time }}
     - ${{ inputs.external-scanner }}
+
+
+
+
+
